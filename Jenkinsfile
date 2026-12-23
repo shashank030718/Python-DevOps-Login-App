@@ -5,15 +5,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'Source code is checked out from GitHub'
-            }
-        }
-
-        stage('Install Dependencies') {
-            steps {
-                sh 'python3 --version'
-                sh 'pip3 --version'
-                sh 'pip3 install -r requirements.txt'
+                echo 'Source code checked out from GitHub'
             }
         }
 
